@@ -4,23 +4,24 @@
   :root {
     color-scheme: dark;
 
-    /* Tier 1: Nautical Pop Palette */
-    --ocean-950: #061729;
-    --ocean-900: #0A2540;
-    --ocean-800: #11385F;
-    --turquoise-500: #00B4D8;
-    --turquoise-300: #72DFEE;
-    --sun-400: #FFD166;
-    --coral-500: #FF6B4A;
+    /* Tier 1: Tramonto sul Ponte (Proposta B) Palette */
+    --ocean-950: #062849;
+    --ocean-900: #0B4F8A;
+    --ocean-800: #115E9E;
+    --turquoise-500: #2EC4B6;
+    --turquoise-300: #7CE5DB;
+    --sun-400: #FFCA3A;
+    --coral-500: #FF595E;
+    --sunset-orange: #FF8A3D;
     --white: #FFFFFF;
-    --slate-200: #DCE7F2;
-    --slate-300: #B4C8DC;
+    --slate-200: #E6F2FA;
+    --slate-300: #BFD8EB;
 
     /* Tier 2: Semantic tokens */
     --bg-page: var(--ocean-950);
-    --bg-card: color-mix(in oklab, var(--ocean-800) 78%, var(--ocean-950));
-    --bg-card-hover: color-mix(in oklab, var(--ocean-800) 92%, var(--turquoise-500));
-    --border-subtle: color-mix(in oklab, var(--turquoise-300) 32%, transparent);
+    --bg-card: color-mix(in oklab, var(--ocean-900) 76%, var(--ocean-950));
+    --bg-card-hover: color-mix(in oklab, var(--ocean-800) 86%, var(--turquoise-500));
+    --border-subtle: color-mix(in oklab, var(--turquoise-300) 34%, transparent);
     --border-strong: var(--sun-400);
     --text-primary: var(--white);
     --text-secondary: var(--slate-200);
@@ -106,7 +107,7 @@
     block-size: 7rem;
     border-radius: 50%;
     padding: 4px;
-    background: linear-gradient(135deg, var(--turquoise-500), var(--sun-400), var(--coral-500));
+    background: linear-gradient(135deg, var(--sun-400), var(--sunset-orange), var(--coral-500), var(--turquoise-500));
     box-shadow: 0 12px 30px color-mix(in oklab, var(--ocean-950) 65%, transparent);
 
     img {
